@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Prabhav Pandey, Web Developer</title>
+    <meta name="claude:search" content="A web developer portfolio with services, image project cards and live demo buttons, with light and dark themes.">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <nav><a class="logo" href="#top">Prabhav Pandey</a><a class="hire" href="https://www.fiverr.com/s/emdBY2D" target="_blank" rel="noopener">Hire Me on Fiverr</a><button type="button" class="burger" aria-label="Menu" aria-expanded="false" onclick="this.setAttribute('aria-expanded',this.parentNode.classList.toggle('open'))"><i></i></button>
+      <div class="menu" onclick="if(event.target.closest('a'))this.parentNode.classList.remove('open')"><a href="#top">Home</a><a href="#work">Portfolio</a><a href="#services">Services</a><a href="#contact">Contact</a><button type="button" class="theme" aria-label="Switch theme">Dark</button></div>
+    </nav>
+    <header class="hero" id="top">
+      <div class="av"><img src="images/profile.jpg" alt="Prabhav Pandey"></div>
+      <h1>I build high-performance websites that convert visitors into customers.</h1>
+      <p class="lead">Specializing in WordPress, E-commerce, and custom responsive web solutions.</p>
+      <a class="btn" href="#work">View My Work</a>
+      <div class="stage">
+        <div class="screen" id="screen">
+          <div class="dots"></div>
+          <div class="view"><b>Designed.<br>Built.<br>Shipped.</b></div>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="block" id="about">
+        <h2 class="up">A bit about me.</h2>
+        <div class="cards">
+          <div class="glass up">
+            <h3>Who I am</h3>
+            <p>A web developer who cares about speed, clarity and small details.</p>
+          </div>
+          <div class="glass up">
+            <h3>What I build</h3>
+            <p>Business websites, online stores and web apps that work well on every screen.</p>
+          </div>
+          <div class="glass up">
+            <h3>How I work</h3>
+            <p>Clear updates, honest timelines and clean code you can build on.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="block" id="services">
+        <h2 class="up">Core Services</h2>
+        <div class="cards">
+          <div class="glass up">
+            <h3>WordPress &amp; E-commerce</h3>
+            <p>Business sites and online stores you can manage yourself.</p>
+          </div>
+          <div class="glass up">
+            <h3>Custom Web Development</h3>
+            <p>Responsive sites, web apps and tools built around your needs.</p>
+          </div>
+          <div class="glass up">
+            <h3>Speed &amp; Performance</h3>
+            <p>Optimization with a target Lighthouse score of 90+.</p>
+          </div>
+          <div class="glass up">
+            <h3>SEO &amp; Maintenance</h3>
+            <p>Search-friendly structure, updates and fixes after launch.</p>
+          </div>
+        </div>
+      </section>
+      <section class="grey" id="work">
+        <h2 class="up">Work that speaks.</h2>
+        <div class="grid six">
+          <article class="pc glass up">
+            <div class="shot"><span>E-commerce preview</span><img src="images/indofibrus.png" alt="Indofibrus website" onerror="this.remove()"></div>
+            <div class="body">
+              <h3>Indofibrus</h3>
+              <p>A homegrown Indian streetwear and apparel brand.</p>
+              <ul class="tags">
+                <li>WordPress</li>
+                <li>Elementor</li>
+              </ul>
+              <div class="actions"><a class="btn" href="https://indofibrus.in/" target="_blank" rel="noopener">View Live</a></div>
+            </div>
+          </article>
+          <article class="pc glass up">
+            <div class="shot"><span>SaaS utility preview</span><img src="images/toolspack.png" alt="ToolsPack website" onerror="this.remove()"></div>
+            <div class="body">
+              <h3>ToolsPack</h3>
+              <p>A suite of free, browser-based web utilities.</p>
+              <ul class="tags">
+                <li>HTML5</li>
+                <li>Tailwind CSS</li>
+                <li>JavaScript</li>
+              </ul>
+              <div class="actions"><a class="btn" href="https://www.toolspack.in/" target="_blank" rel="noopener">View Live</a></div>
+            </div>
+          </article>
+          <article class="pc glass up">
+            <div class="shot"><span>Astrology preview</span><img src="images/astrosaagar.png" alt="AstroSaagar website" onerror="this.remove()"></div>
+            <div class="body">
+              <h3>AstroSaagar</h3>
+              <p>An Indian online astrology portal.</p>
+              <ul class="tags">
+                <li>WordPress</li>
+                <li>Elementor</li>
+              </ul>
+              <div class="actions"><a class="btn" href="https://astrosaagar.com/" target="_blank" rel="noopener">View Live</a></div>
+            </div>
+          </article>
+          <article class="pc glass up">
+            <div class="shot"><span>Real estate preview</span><img src="images/prayag.png" alt="Prayag Property Guide website" onerror="this.remove()"></div>
+            <div class="body">
+              <h3>Prayag Property Guide</h3>
+              <p>An independent, non-commercial buyer-education concept website.</p>
+              <ul class="tags">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+              </ul>
+              <div class="actions"><a class="btn" href="https://prayagpropertyguide.vercel.app/" target="_blank" rel="noopener">View Live</a></div>
+            </div>
+          </article>
+          <article class="pc glass up">
+            <div class="shot"><span>Cafe preview</span><img src="images/cafe.png" alt="Royal Cafe website" onerror="this.remove()"></div>
+            <div class="body">
+              <h3>Royal Cafe</h3>
+              <p>An independent landing page for Royal Café in Hazratganj, Lucknow.</p>
+              <ul class="tags">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+              </ul>
+              <div class="actions"><a class="btn" href="https://royalcafelucknow.vercel.app/" target="_blank" rel="noopener">View Live</a></div>
+            </div>
+          </article>
+          <article class="pc glass up">
+            <div class="shot"><span>Dental preview</span><img src="images/dental.png" alt="Ivory Dental Studio website" onerror="this.remove()"></div>
+            <div class="body">
+              <h3>Ivory Dental Studio</h3>
+              <p>A website for a proposed dental clinic brand.</p>
+              <ul class="tags">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+              </ul>
+              <div class="actions"><a class="btn" href="https://ivorydentalstudio-three.vercel.app/" target="_blank" rel="noopener">View Live</a></div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="skills" id="skills">
+        <h2 class="up">The toolkit.</h2>
+        <p class="up">React, JavaScript, Tailwind, Html5, CSS3, PostgreSQL, Git, Wordpress, Elementor.</p>
+      </section>
+      <section class="block" id="process">
+        <h2 class="up">From idea to launch.</h2>
+        <div class="cards">
+          <div class="glass up">
+            <h3>1. Discover</h3>
+            <p>We agree on goals, users and scope.</p>
+          </div>
+          <div class="glass up">
+            <h3>2. Design</h3>
+            <p>You see and approve the layout before I code.</p>
+          </div>
+          <div class="glass up">
+            <h3>3. Build</h3>
+            <p>I develop and test, sharing progress as I go.</p>
+          </div>
+          <div class="glass up">
+            <h3>4. Launch</h3>
+            <p>I deploy the site and help you run it.</p>
+          </div>
+        </div>
+      </section>
+      <section class="block" id="faq">
+        <h2 class="up">Questions.</h2>
+        <details class="glass up">
+          <summary>How long does a website take?</summary>
+          <p>It depends on scope. You get a timeline before work starts.</p>
+        </details>
+        <details class="glass up">
+          <summary>Will it work on phones?</summary>
+          <p>Yes. Every site is designed for mobile first.</p>
+        </details>
+        <details class="glass up">
+          <summary>Can you update my existing site?</summary>
+          <p>Yes. I can redesign it or improve its speed and features.</p>
+        </details>
+      </section>
+      <section class="block" id="contact">
+        <h2 class="up">Let’s talk.</h2>
+        <p class="lead">Ready to start your project? <a class="fl" href="https://www.fiverr.com/s/emdBY2D" target="_blank" rel="noopener">Hire me on Fiverr.</a></p>
+        <form id="form" class="glass up" action="https://formspree.io/f/YOUR_FORM_ID" method="post">
+          <input name="name" placeholder="Your name" aria-label="Your name" required>
+          <input type="email" name="email" placeholder="Your email" aria-label="Your email" required>
+          <textarea name="message" rows="5" placeholder="Project details" aria-label="Project details" required></textarea>
+          <button class="btn">Send message</button>
+          <p id="status" role="status"></p>
+        </form>
+      </section>
+    </main>
+    <footer>© 2026 Prabhav Pandey</footer>
+    <script src="script.js"></script>
+  </body>
+</html>
