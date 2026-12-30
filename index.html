@@ -214,52 +214,68 @@
   <style>
     .social {
       display: flex;
-      flex-wrap: wrap;
       justify-content: center;
-      gap: 0.75rem;
+      flex-wrap: wrap;
+      gap: 1rem;
       margin-bottom: 1rem;
     }
 
     .social a {
-      min-width: 7.5rem;
-      padding: 0.65rem 1.2rem;
-      border: 1px solid rgba(128, 128, 150, 0.35);
-      border-radius: 99px;
-      color: var(--ink);
-      font-weight: 600;
-      text-decoration: none;
-      transition: transform 0.1s ease-out, color 0.1s, border-color 0.1s;
+      width: 3rem;
+      height: 3rem;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      color: #fff;
+      transition: transform 0.1s ease-out;
+    }
+
+    .social a::before {
+      content: "";
+      width: 1.4rem;
+      height: 1.4rem;
+      background: currentColor;
+      -webkit-mask: var(--icon) center / contain no-repeat;
+      mask: var(--icon) center / contain no-repeat;
+    }
+
+    .social .fiverr {
+      background: #1dbf73;
+      --icon: url("https://cdn.jsdelivr.net/npm/simple-icons@11.14.0/icons/fiverr.svg");
+    }
+
+    .social .facebook {
+      background: #1877f2;
+      --icon: url("https://cdn.jsdelivr.net/npm/simple-icons@11.14.0/icons/facebook.svg");
+    }
+
+    .social .linkedin {
+      background: #0a66c2;
+      --icon: url("https://cdn.jsdelivr.net/npm/simple-icons@11.14.0/icons/linkedin.svg");
+    }
+
+    .social .github {
+      background: #24292f;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      --icon: url("https://cdn.jsdelivr.net/npm/simple-icons@11.14.0/icons/github.svg");
     }
 
     .social a:active {
-      transform: scale(0.97);
+      transform: scale(0.92);
     }
 
     @media (hover: hover) {
       .social a:hover {
-        color: var(--link);
-        border-color: var(--link);
-        transform: translateY(-2px);
-      }
-    }
-
-    @media (max-width: 480px) {
-      .social {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-      }
-
-      .social a {
-        min-width: 0;
+        transform: translateY(-3px);
       }
     }
   </style>
 
   <div class="social">
-    <a href="https://www.fiverr.com/s/emdBY2D" target="_blank" rel="noopener">Fiverr</a>
-    <a href="https://www.facebook.com/share/1MCC2qJbYn/" target="_blank" rel="noopener">Facebook</a>
-    <a href="https://www.linkedin.com/in/prabhav-pandey-webdev" target="_blank" rel="noopener">LinkedIn</a>
-    <a href="https://github.com/prabhavpandey1224?tab=repositories" target="_blank" rel="noopener">GitHub</a>
+    <a class="fiverr" href="https://www.fiverr.com/s/emdBY2D" target="_blank" rel="noopener" aria-label="Fiverr" title="Fiverr"></a>
+    <a class="facebook" href="https://www.facebook.com/share/1MCC2qJbYn/" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"></a>
+    <a class="linkedin" href="https://www.linkedin.com/in/prabhav-pandey-webdev" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"></a>
+    <a class="github" href="https://github.com/prabhavpandey1224?tab=repositories" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"></a>
   </div>
   <p>© 2026 Prabhav Pandey</p>
 </footer>
